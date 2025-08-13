@@ -1,6 +1,6 @@
 <p align="center">
   <a href="" rel="noopener">
- <img width=200px height=200px src="D:\dev\python\piscine python" alt="piscine logo"></a>
+ <img width=200px height=200px src="../img.jpg" alt="piscine logo"></a>
 </p>
 
 <h3 align="center">EXO 1 BASE & IO FIZZBUZZ</h3>
